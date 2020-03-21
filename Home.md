@@ -21,7 +21,20 @@ The M0 counts milliseconds until the interval threshold is meant and it then tak
 The web gateway receives the broadcast and evaluates the following:
 
 1. Is the message addressed to me?
-2. Is the message payload 1 or 12 bytes?
+2. Is the message from the soil sensor?
+3. Is the message payload 1 or 12 bytes?
     * If the message payload is 1 byte, it contains moisture data.
     * If the message payload is 12 bytes, it contains temperature data.
-3. Publish the data over MQTT to [io.Adafruit](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) where the data can be stored and analyzed
+4. Publish the data over MQTT to [io.Adafruit](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) where the data can be stored and analyzed
+
+### Sensor ID
+
+I am using a minimally modified version of [Sadeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa) to handle addressing and sensor ID. 
+
+#### DS18B20
+
+The DS18B20 probes each have a unique, 9-byte address burned in at the factory. On the units I have, the last byte of the addresses are unique so I use the last byte to ID the probe's data. This way the soil sensor can tell the ESP8266 which sensor retrieved the data and the ESP8266 can publish to the correct MQTT feed. 
+
+#### FC-28
+
+When building the LoRa packet header for the moisture data, Sensor A is identified as 0x1 and Sensor B is identified as 0x2. The web gateway looks for those addresses and knows to publish to the appropriate MQTT feed for each set of data. 
