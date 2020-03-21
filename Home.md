@@ -38,3 +38,13 @@ The DS18B20 probes each have a unique, 9-byte address burned in at the factory. 
 #### FC-28
 
 When building the LoRa packet header for the moisture data, Sensor A is identified as 0x1 and Sensor B is identified as 0x2. The web gateway looks for those addresses and knows to publish to the appropriate MQTT feed for each set of data. 
+
+## Probe Placement
+
+### DS18B20
+
+Each of the temperature probes are buried 15cm. I used a 10X250cm masonry drill bit to make the holes. 
+
+### FC-28
+
+Each of the moisture probes are buried to the black separation line of the probe (4cm deep). 
