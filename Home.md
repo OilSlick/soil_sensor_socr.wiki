@@ -19,8 +19,9 @@ NCR18650B 3400mAh 3.6V 30A Li-ion Battery
 The M0 counts milliseconds until the interval threshold is meant and it then takes readings and broadcasts the readings using the LoRa radio. I already have a web gateway unit built that receives LoRa transmissions from other gadgets around the house. It is an ESP8266 unit with a LoRa radio.
 
 The web gateway receives the broadcast and evaluates the following:
+
 1. Is the message addressed to me?
 2. Is the message payload 1 or 12 bytes?
-2a. If the message payload is 1 byte, it contains moisture data.
-2b. If the message payload is 12 bytes, it contains temperature data.
+..a. If the message payload is 1 byte, it contains moisture data.
+..b. If the message payload is 12 bytes, it contains temperature data.
 3. Publish the data over MQTT to [io.Adafruit](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) where the data can be stored and analyzed
