@@ -1,3 +1,5 @@
+#Hardware
+
 The overall sensor is comprised of the following components:
 
 2 X [Waterproof DS18B20 Digital temperature sensor](https://www.adafruit.com/product/381)
