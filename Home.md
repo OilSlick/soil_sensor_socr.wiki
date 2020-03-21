@@ -43,7 +43,7 @@ When building the LoRa packet header for the moisture data, Sensor A is identifi
 
 ### DS18B20
 
-Each of the temperature probes are buried 15cm. I used a 10X250cm masonry drill bit to make the holes. 
+Each of the temperature probes is buried 15cm. I used a 10X250cm masonry drill bit to make the holes. 
 
 ### FC-28
 
