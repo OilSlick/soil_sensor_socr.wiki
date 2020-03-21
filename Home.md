@@ -16,7 +16,7 @@ NCR18650B 3400mAh 3.6V 30A Li-ion Battery
 
 ## Overall Function
 
-The M0 counts milliseconds until the interval threshold is meant and it then takes readings and broadcasts the readings using the LoRa radio. I already have a web gateway unit built that received LoRa transmissions from other gadgets around the house. It is an ESP8266 unit with a LoRa radio.
+The M0 counts milliseconds until the interval threshold is meant and it then takes readings and broadcasts the readings using the LoRa radio. I already have a web gateway unit built that receives LoRa transmissions from other gadgets around the house. It is an ESP8266 unit with a LoRa radio.
 
 The web gateway receives the broadcast and evaluates the following:
 1. Is the message addressed to me?
