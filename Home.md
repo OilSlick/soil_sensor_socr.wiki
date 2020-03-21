@@ -1,3 +1,7 @@
+## Initial Build
+
+As I complete the initial build, I'm updating a [Twitter thread](https://twitter.com/OilSlickCoffee/status/1239698555561865216). There are photos there and you are welcome to follow along there and even comment if you'd like. 
+
 ## Hardware
 
 The overall sensor is comprised of the following components:
