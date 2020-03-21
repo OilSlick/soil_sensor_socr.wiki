@@ -47,4 +47,4 @@ Each of the temperature probes is buried 15cm. I used a 10X250cm masonry drill b
 
 ### FC-28
 
-Each of the moisture probes are buried to the black separation line of the probe (4cm deep). 
+Each of the moisture probes is buried to the black separation line of the probe (4cm deep). 
