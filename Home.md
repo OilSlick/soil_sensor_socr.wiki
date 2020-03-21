@@ -1,4 +1,4 @@
-#Hardware
+# Hardware
 
 The overall sensor is comprised of the following components:
 
@@ -11,3 +11,5 @@ The overall sensor is comprised of the following components:
 [6V 3.5W Solar panel - 3.5 Watt](https://www.adafruit.com/product/500)
 
 [USB / DC / Solar Lithium Ion/Polymer charger - v2](https://www.adafruit.com/product/390)
+
+NCR18650B 3400mAh 3.6V 30A Li-ion Battery
