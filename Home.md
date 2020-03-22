@@ -20,20 +20,29 @@ NCR18650B 3400mAh 3.6V 30A Li-ion Battery
 
 ## Overall Function
 
-The M0 counts milliseconds until the interval threshold is met and it then takes readings and broadcasts the readings using the LoRa radio. I already have a web gateway unit built that receives LoRa transmissions from other gadgets around the house. It is an ESP8266 unit with a LoRa radio.
+The M0 counts milliseconds until the interval threshold is met and it then takes readings from the sensors one at a time and broadcasts the readings (one at a time) using the LoRa radio. There is 5s delay between each successive sensor reading+broadcast to make sure the web gateway has time to receive the transmission and pass it on to the Web. 
+
+The loop does the following:
+
+1. Has it been 5 minutes since the last reading?
+2. If it has, read each sensor, serially and broadcast the data via LoRa.
+3. Has it been 60 minutes since the last power report?
+4. If it has, read the power voltage and broadcast it via LoRa. 
+
+I already have a LoRa-to-Web gateway unit built that receives LoRa transmissions from other gadgets around the house. I added code for it to work with the soil sensor. The Web gateway is an ESP8266 unit with a LoRa radio.
 
 The web gateway receives the broadcast and evaluates the following:
 
 1. Is the message addressed to me?
 2. Is the message from the soil sensor?
-3. Is the message payload 1 or 12 bytes?
-    * If the message payload is 1 byte, it contains moisture data.
+3. Is the message payload 2 or 12 bytes?
+    * If the message payload is 2 bytes, it contains moisture data or battery data.
     * If the message payload is 12 bytes, it contains temperature data.
 4. Publish the data over MQTT to [io.Adafruit](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) where the data can be stored and analyzed
 
 ### Sensor ID
 
-I am using a minimally modified version of [Sadeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa) to handle addressing and sensor ID. 
+I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa) to handle addressing and sensor ID. 
 
 #### DS18B20
 
