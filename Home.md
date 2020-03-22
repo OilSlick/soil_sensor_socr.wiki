@@ -31,7 +31,7 @@ The loop does the following:
 
 I already have a LoRa-to-Web gateway unit built that receives LoRa transmissions from other gadgets around the house. I added code for it to work with the soil sensor. The Web gateway is an ESP8266 unit with a LoRa radio.
 
-The web gateway receives the broadcast and evaluates the following:
+The web gateway receives the LoRa broadcast and evaluates the following:
 
 1. Is the message addressed to me?
 2. Is the message from the soil sensor?
