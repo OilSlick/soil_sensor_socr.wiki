@@ -4,7 +4,7 @@
 
 This is (hopefully) for a school project for a soil sciences class. I say *hopefully* because the full details of the assignment haven't been released yet, just a teaser about research to do. So I figured rather than just research theory, I would throw in some field work. And even if I am not able to use this for the school project, it is still a learning experience. 
 
-The goal is to compare a patch of lawn that has fully exposed soil to a patch of lawn covered with a broadleaf grass to see any differences in temperature and water.
+The goal is to compare a patch of lawn that has fully exposed soil to a patch of lawn covered with a broadleaf grass to see any differences in temperature and moisture.
 
 ### This WiKi
 
