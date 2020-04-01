@@ -60,4 +60,4 @@ Each of the temperature probes is buried 15cm. I used a 10X250cm masonry drill b
 
 ### FC-28
 
-Each of the moisture probes is buried to the black separation line of the probe (4cm deep). 
+Each of the moisture probes is buried to the black separation line of the probe (4cm deep). You can read more about my use of the FC-28 [here](https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor).
