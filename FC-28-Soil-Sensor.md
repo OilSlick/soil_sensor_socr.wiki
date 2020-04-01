@@ -11,7 +11,7 @@ So keep in mind that using the FC-28 in this way gives us a rough, indirect meas
 The units can provide digital output (wet/dry) or analog output (a wetness range). The analog range is programmatically 0-1023, with 1023 being completely dry. The units measure electrical resistance between the two fork-prongs of the probe. When the prongs are buried in soil, the sensor measures the resistance in that soil. More water in the soil generally means less electrical resistance. Water conducts electricity, but variably, depending on its hardness, with distilled water being less conductive than a highly mineralized, say hard water. 
 
 ## Working with the data
-Reading the analog value from the FC-28 is simply an analogRead of the data pin. In the example below, I pass the parameter *moisturePin* to the function to identify which probe to poll since there are two. 
+Reading the analog value from the FC-28 is simply an [*analogRead()*](https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/) of the data pin. In the example below, I pass the parameter *moisturePin* to the function to identify which probe to poll since there are two. 
 
 ```
 int ValueRawMoistureSensor = analogRead(moisturePin);
