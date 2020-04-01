@@ -23,7 +23,7 @@ I then transmit the data using a LoRa radio to a web gateway in the house. The w
 
 This isn’t really calibrating the sensor as much as it’s setting a ceiling for “full-wetness.” Remember the sensor can report a range between 0 - 1023 and that’s a measure of resistance, and water is comparatively a poor conductor. With the probe submerged in water, the sensor does not report  an analog value of “0” because there is still some resistance.
 
-Therefore to “calibrate” a rough saturation point, I put the sensor in water and record the value. Then using *map()* I set that as the 100% value like this:
+Therefore to “calibrate” a rough saturation point, I put the sensor in water and record the value it reported (380). Then using *map()* I set that as the 100% value like this:
 
 ```
 int MoistureMapped = map(MoistureRaw,1023,380,0,100);
