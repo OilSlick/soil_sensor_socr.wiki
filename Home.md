@@ -67,13 +67,13 @@ The web gateway receives the LoRa broadcast and evaluates the following:
 
 ### LoRa radio
 
-I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa). The 'duplex protocol' example from Sandeep simply creates a standard 'packet header' of information that all LoRa devices in the network know and utilize. For example, each LoRa transmission payload consists of the following information in the following order (each piece of information is one byte):
+I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa). The 'duplex protocol' example from Sandeep simply creates a standard 'packet header' of information that all LoRa devices in the network know and utilize. For example, each LoRa transmission payload consists of the following information in the following order (each piece of information is one byte) in the first five bytes of overall payload:
 
-* Destination address (an arbitrary address you give to each LoRa radio)
-* Local address
-* Message count (a crude message ID for this sending device)
-* Size of payload (meaning the size of data coming after the header)
-* Payload 
+* Byte 1: Destination address (an arbitrary address you give to each LoRa radio)
+* Byte 2: Local address
+* Byte 3: Message count (a crude message ID for this sending device)
+* Byte 4: Size of payload (meaning the size of data coming after the header)
+* Byte 5: Payload begins
 
 In LoRa terms, it's all just payload. But each microcontroller using the duplex protocol expects the first five bytes of data to be formatted as above. And because it's a radio transmission, all of the data is broadcasted and all units who can receive the radio transmission receive the full payload. But with the addressing scheme you can make conditional decisions for processing the payload received and you can do some error handling (checking payload size, etc). 
 
