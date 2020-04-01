@@ -59,9 +59,17 @@ The web gateway receives the LoRa broadcast and evaluates the following:
 4. Decode and reformat the data into human-readable format
 5. Publish the data over MQTT to [io.Adafruit](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) where the data can be stored and analyzed
 
-### Sensor ID
+### LoRa radio
 
-I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa) to handle addressing and sensor ID. 
+I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa). The 'duplex protocol' example from Sandeep simply creates a standard 'packet header' of information that all LoRa devices in the network know and utilize. For example, each LoRa transmission payload consists of the following information in the following order (each piece of information is one byte):
+
+* Destination address (an arbitrary address you give to each LoRa radio)
+* Local address
+* Message count (a crude message ID for this sending device)
+* Size of payload (meaning the size of data coming after the header)
+* Payload 
+
+In LoRa terms, it's all just payload. But each microcontroller using the duplex protocol expects the first five bytes of data to be formatted as above. And because it's a radio transmission, all of the data is broadcasted and all units who can receive the radio transmission do. But with the addressing scheme you can make conditional decisions for processing the payload received and you can do some error handling (checking payload size, etc). 
 
 #### DS18B20
 
