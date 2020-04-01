@@ -4,7 +4,7 @@ This was my first time using one of these and I was pleasantly surprised at how 
 
 ### Function
 
-These are relatively straight-forward temperature probes with ±0.5°C precision. Each one has a unique, 64-bit ID burned in at the factory, allowing multiple units to be connected to one data pin on the microcontroller. I found this aspect to work right out of the box, without a hitch. 
+These are relatively straight-forward temperature probes with ±0.5°C precision. Each one has a unique, 64-bit ID burned in at the factory, allowing multiple units to be connected to one data pin on the microcontroller. I found this aspect to work right out of the box, without a hitch. [Adafruit has a little more information](https://www.adafruit.com/product/381) about the units but no tutorial yet but these things are relatively straight-forward to get deployed quickly and collecting data. 
 
 ## Working with the data
 I worked with the example provided by OneWire and whittled the code down until I had the parts I needed (and I still have too much). The example code shows you how to poll devices, get addresses, determine device type, and ultimately retrieve and decode the data. I created a function and pass an address variable (the last byte of the devices hard-wired address) to differentiate the two probes. Here is the meat-and-potatoes of data retrieval (again, largely a cut-and-paste from the example):
