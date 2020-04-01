@@ -1,6 +1,8 @@
 
 ## Overview
-This was my first time using one of these and I was pleasantly surprised at how easy it was to deploy. Like the  [FC-28 sensors](https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor), I bought two (actually three with another project in mind) from the same vendor in Singapore. 
+This was my first time using one of these and I was pleasantly surprised at how easy it was to deploy. Like the  [FC-28 sensors](https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor), I bought two (actually three with another project in mind) from the same vendor in Singapore.
+
+Each of the temperature probes is buried 15cm. I used a 10mm X 250mm masonry drill bit to bore the holes. I marked 15cm on the drill bit with a sharpie to gauge hole-depth. The probes have 3.5cm of exposed surface at the tip, so in this deployment they are reporting the temperature at roughly 11.5cm to 15cm. 
 
 ### Function
 
