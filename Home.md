@@ -69,7 +69,7 @@ I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protoco
 * Size of payload (meaning the size of data coming after the header)
 * Payload 
 
-In LoRa terms, it's all just payload. But each microcontroller using the duplex protocol expects the first five bytes of data to be formatted as above. And because it's a radio transmission, all of the data is broadcasted and all units who can receive the radio transmission do. But with the addressing scheme you can make conditional decisions for processing the payload received and you can do some error handling (checking payload size, etc). 
+In LoRa terms, it's all just payload. But each microcontroller using the duplex protocol expects the first five bytes of data to be formatted as above. And because it's a radio transmission, all of the data is broadcasted and all units who can receive the radio transmission receive the full payload. But with the addressing scheme you can make conditional decisions for processing the payload received and you can do some error handling (checking payload size, etc). 
 
 #### DS18B20
 
