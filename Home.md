@@ -8,7 +8,7 @@ The goal is to compare a patch of lawn that has fully exposed soil to a patch of
 
 ### Twitter
 
-I've been experimenting with how I share information about the initial build, using a 'leave the garage door open' philosophy (basically letting the neighbors see my work). I have a lengthy [Twitter thread](https://twitter.com/OilSlickCoffee/status/1239698555561865216) that I've updated as I go. It forks around at places as I have side comments about specific tweets. An [unroll](https://www.theverge.com/2020/2/25/21152579/twitter-thread-easier-full-text-reading-unroll-how-to) tool might be useful. But as you browse the thread, if you see a Tweet with multiple comments, it's a fork in the thread, and I think at some point I was updating a fork instead of the main thread ¯\_(ツ)_/¯
+I've been experimenting with how I share information about the initial build, using a 'leave the garage door open' philosophy (basically letting the neighbors see my work). I have a lengthy [Twitter thread](https://twitter.com/OilSlickCoffee/status/1239698555561865216) that I've updated as I go. It forks around at places as I have side comments about specific tweets. An [unroll](https://www.theverge.com/2020/2/25/21152579/twitter-thread-easier-full-text-reading-unroll-how-to) tool might be useful. But as you browse the thread, if you see a Tweet with multiple comments, it's a fork in the thread, and I think at some point I was updating a fork instead of the main thread. Viewer be warned. 
 
 ### io.Adafruit
 
