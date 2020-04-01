@@ -56,7 +56,8 @@ The web gateway receives the LoRa broadcast and evaluates the following:
 3. Is the message payload 2 or 12 bytes?
     * If the message payload is 2 bytes, it contains moisture data or battery data.
     * If the message payload is 12 bytes, it contains temperature data.
-4. Publish the data over MQTT to [io.Adafruit](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) where the data can be stored and analyzed
+4. Decode and reformat the data into human-readable format
+5. Publish the data over MQTT to [io.Adafruit](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) where the data can be stored and analyzed
 
 ### Sensor ID
 
