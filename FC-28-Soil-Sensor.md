@@ -17,7 +17,7 @@ Reading the analog value from the FC-28 is simply an analogRead of the data pin.
 int ValueRawMoistureSensor = analogRead(moisturePin);
 ```
  
-I then transmit the data using a LoRa radio to a web gateway in the house. The web gateway receives the raw, analog value and using the *map()* function converts the raw analog value to a percentage based on a range I set (see below). 
+I then transmit the data using a LoRa radio to a web gateway in the house. The web gateway receives the raw, analog value and using Arduino's [*map()*](https://www.arduino.cc/reference/en/language/functions/math/map/) function converts the raw analog value to a percentage based on a range I set (see below). 
 
 ### Calibrating
 
