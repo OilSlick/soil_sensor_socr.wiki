@@ -1,5 +1,11 @@
 ## Project information
 
+### Background
+
+This is (hopefully) for a school project for a soil sciences class. I say "hopefully" because the full details of the assignment haven't been released yet, just a teaser about research to do. So I figured rather than just research theory, I would throw in some field work. And even if I am not able to use this for the school project, it is still a learning experience. 
+
+The goal is to compare a patch of lawn that has fully exposed soil to a patch of lawn covered with a broadleaf grass to see any differences in temperature and water.
+
 ### Twitter
 
 I've been experimenting with how I share information about the initial build, using a 'leave the garage door open' philosophy (basically letting the neighbors see my work). I have a lengthy [Twitter thread](https://twitter.com/OilSlickCoffee/status/1239698555561865216) that I've updated as I go. It forks around at places as I have side comments about specific tweets. An [unroll](https://www.theverge.com/2020/2/25/21152579/twitter-thread-easier-full-text-reading-unroll-how-to) tool might be useful. 
