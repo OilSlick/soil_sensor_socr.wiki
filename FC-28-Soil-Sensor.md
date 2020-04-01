@@ -6,6 +6,8 @@ The FC-28 is really a crude way to measure the moisture level of a soil. There a
 
 So keep in mind that using the FC-28 in this way gives us a rough, indirect measure of water content in the soil. Given that, I’m hoping to simply see trends such as “more wet after a rain” and “more dry after days of no rain” and *hopefully* trends where the moisture of the covered soil differs in some way from the exposed soil. 
 
+Each of the moisture probes is buried to the black separation line of the probe allowing the device to be exposed to the top 4cm of soil. 
+
 ### Function
 
 The units can provide digital output (wet/dry) or analog output (a wetness range). The analog range is programmatically 0-1023, with 1023 being completely dry. The units measure electrical resistance between the two fork-prongs of the probe. When the prongs are buried in soil, the sensor measures the resistance in that soil. More water in the soil generally means less electrical resistance. Water conducts electricity, but variably, depending on its hardness, with distilled water being less conductive than a highly mineralized, say hard water. 
@@ -18,6 +20,8 @@ int ValueRawMoistureSensor = analogRead(moisturePin);
 ```
  
 I then transmit the data using a LoRa radio to a web gateway in the house. The web gateway receives the raw, analog value and using Arduino's [*map()*](https://www.arduino.cc/reference/en/language/functions/math/map/) function converts the raw analog value to a percentage based on a range I set (see below). 
+
+When building the LoRa packet header for the moisture data, Sensor A is identified as 0x1 and Sensor B is identified as 0x2. The web gateway looks for those addresses and knows to publish to the appropriate MQTT feed for each set of data. 
 
 ### Calibrating
 
