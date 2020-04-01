@@ -6,6 +6,12 @@ This is (hopefully) for a school project for a soil sciences class. I say "hopef
 
 The goal is to compare a patch of lawn that has fully exposed soil to a patch of lawn covered with a broadleaf grass to see any differences in temperature and water.
 
+### This WiKi
+
+To the right of this text is an index of sorts of all the pages included in this WiKi. This will be the main location for detailed information about the overall unit and relevant components. 
+
+If you're not familiar with GitHub (this site/service); GitHub allows one to publish code, track changes, and manage changes from multiple people, among other things. You can see the code for the microcontroller using the navigation link titled [<>Code](https://github.com/OilSlick/soil_sensor_socr) above. 
+
 ### Twitter
 
 I've been experimenting with how I share information about the initial build, using a 'leave the garage door open' philosophy (basically letting the neighbors see my work). I have a lengthy [Twitter thread](https://twitter.com/OilSlickCoffee/status/1239698555561865216) that I've updated as I go. It forks around at places as I have side comments about specific tweets. An [unroll](https://www.theverge.com/2020/2/25/21152579/twitter-thread-easier-full-text-reading-unroll-how-to) tool might be useful. But as you browse the thread, if you see a Tweet with multiple comments, it's a fork in the thread, and I think at some point I was updating a fork instead of the main thread. Viewer be warned. 
