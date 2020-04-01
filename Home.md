@@ -83,7 +83,7 @@ When building the LoRa packet header for the moisture data, Sensor A is identifi
 
 ### DS18B20
 
-Each of the temperature probes is buried 15cm. I used a 10X250cm masonry drill bit to make the holes. 
+Each of the temperature probes is buried 15cm. I used a 10X250cm masonry drill bit to make the holes. More on my use of the [DS18B20 on this WiKi page](https://github.com/OilSlick/soil_sensor_socr/wiki/DS18B20-Digital-temperature-sensor)
 
 ### FC-28
 
