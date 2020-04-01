@@ -1,0 +1,32 @@
+## Overview
+
+I originally bought two identical probes from a shop in Singapore. I wanted them to be the same  to eliminate as many variables as possible for the comparison between covered and exposed soil.
+
+The FC-28 is really a crude way to measure the moisture level of a soil. There are a lot of variables in play such as soil-contact with the probe, mineral content of the soil and the water, etc. Anything that can impact electrical conductivity will affect the results.
+
+So keep in mind that using the FC-28 in this way gives us a rough, indirect measure of water content in the soil. Given that, I’m hoping to simply see trends such as “more wet after a rain” and “more dry after days of no rain” and *hopefully* trends where the moisture of the covered soil differs in some way from the exposed soil. 
+
+### Function
+
+The units can provide digital output (wet/dry) or analog output (a wetness range). The analog range is programmatically 0-1023, with 1023 being completely dry. The units measure electrical resistance between the two fork-prongs of the probe. When the prongs are buried in soil, the sensor measures the resistance in that soil. More water in the soil generally means less electrical resistance. Water conducts electricity, but variably, depending on its hardness, with distilled water being less conductive than a highly mineralized, say hard water. 
+
+## Working with the data
+Reading the analog value from the FC-28 is simply an analogRead of the data pin. In the example below, I pass the parameter *moisturePin* to the function to identify which probe to poll since there are two. 
+
+```
+int ValueRawMoistureSensor = analogRead(moisturePin);
+```
+ 
+I then transmit the data using a LoRa radio to a web gateway in the house. The web gateway receives the raw, analog value and using the *map()* function converts the raw analog value to a percentage based on a range I set (see below). 
+
+### Calibrating
+
+This isn’t really calibrating the sensor as much as it’s setting a ceiling for “full-wetness.” Remember the sensor can report a range between 0 - 1023 and that’s a measure of resistance, and water is comparatively a poor conductor. With the probe submerged in water, the sensor does not report  an analog value of “0” because there is still some resistance.
+
+Therefore to “calibrate” a rough saturation point, I put the sensor in water and record the value. Then using *map()* I set that as the 100% value like this:
+
+```
+int MoistureMapped = map(MoistureRaw,1023,380,0,100);
+```
+
+That converts the analog range of 1023 - 380 to the percentage range of 0 - 100%. The mapped value is then sent to [io.Adafruit.com](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) using MQTT and is available for graphing and analyzing. 
