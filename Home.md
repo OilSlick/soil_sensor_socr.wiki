@@ -8,7 +8,7 @@ The overall sensor is comprised of the following components:
 
 2 X [Waterproof DS18B20 Digital temperature sensor](https://www.adafruit.com/product/381)
 
-2 X [FC-28 Soil Moisture Meter](http://klinikrobot.com/product/sensor/soil-moisture-sensor/soil-moisture-hygrometer-sensor-fc-28.html)
+2 X [FC-28 Soil Moisture Meter](http://klinikrobot.com/product/sensor/soil-moisture-sensor/soil-moisture-hygrometer-sensor-fc-28.html) [(more information on my usage of the FC-28)](https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor)
 
 [Adafruit Feather M0 with LoRa Radio Module](https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/overview)
 
