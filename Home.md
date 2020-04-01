@@ -1,3 +1,15 @@
+## Project information
+
+### Twitter
+
+I've been experimenting with how I share information about the initial build, using a 'leave the garage door open' philosophy (basically letting the neighbors see my work). I have a lengthy [Twitter thread](https://twitter.com/OilSlickCoffee/status/1239698555561865216) that I've updated as I go. It forks around at places as I have side comments about specific tweets. An [unroll](https://www.theverge.com/2020/2/25/21152579/twitter-thread-easier-full-text-reading-unroll-how-to) tool might be useful. 
+
+### io.Adafruit
+
+The data is all ultimately published to [io.Adafruit](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) where I have a publicly accessible dashboard created to view and analyze the data. If you don't have an account on io.Adafruit, you'll just see the most recent, static data. It won't refresh (stream) live. 
+
+On that dashboard I have created two graphs; one for temp and one for moisture. That makes it easy to compare moisture A to moisture B and temperature A to temperature B
+
 ## Initial Build
 
 As I complete the initial build, I'm updating a [Twitter thread](https://twitter.com/OilSlickCoffee/status/1239698555561865216). There are photos there and you are welcome to follow along there and even comment if you'd like. That Twitter thread kinda forks around in a couple of places as I've had "side" conversations about certain tweets, so do explore around it a bit. This is as much an experiment with Twitter and "working with the garage door open" as it is testing soil. 
