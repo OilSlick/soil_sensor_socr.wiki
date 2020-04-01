@@ -76,21 +76,3 @@ I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protoco
 * Byte 5: Payload begins
 
 In LoRa terms, it's all just payload. But each microcontroller using the duplex protocol expects the first five bytes of data to be formatted as above. And because it's a radio transmission, all of the data is broadcasted and all units who can receive the radio transmission receive the full payload. But with the addressing scheme you can make conditional decisions for processing the payload received and you can do some error handling (checking payload size, etc). 
-
-#### DS18B20
-
-The DS18B20 probes each have a unique, 9-byte address burned in at the factory. On the units I have, the last byte of the addresses are unique so I use the last byte to ID the probe's data. This way the soil sensor can tell the ESP8266 which sensor retrieved the data and the ESP8266 can publish to the correct MQTT feed. 
-
-#### FC-28
-
-When building the LoRa packet header for the moisture data, Sensor A is identified as 0x1 and Sensor B is identified as 0x2. The web gateway looks for those addresses and knows to publish to the appropriate MQTT feed for each set of data. 
-
-## Probe Placement
-
-### DS18B20
-
-Each of the temperature probes is buried 15cm. I used a 10X250cm masonry drill bit to make the holes. More on my use of the [DS18B20 on this WiKi page](https://github.com/OilSlick/soil_sensor_socr/wiki/DS18B20-Digital-temperature-sensor)
-
-### FC-28
-
-Each of the moisture probes is buried to the black separation line of the probe (4cm deep). You can read more about my use of the FC-28 [here](https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor).
