@@ -36,3 +36,7 @@ int MoistureMapped = map(MoistureRaw,1023,380,0,100);
 That converts the analog range of 1023 - 380 to the percentage range of 0 - 100%. The mapped value is then sent to [io.Adafruit.com](https://io.adafruit.com/mcwresearch/dashboards/soil-sensor-socr) using MQTT and is available for graphing and analyzing.
 
 A better way of calibrating might be to soak the soil until it puddles around the probe and use that as the 100% saturation point...
+
+Update April 22, 2020: I later did this form of 'calibration' and it came to the same results as a glass of water. 
+
+<a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/calibrating.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/calibrating.jpeg" width="35%"></a> <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/calibrating1.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/calibrating1.jpeg" width="35%"></a>
