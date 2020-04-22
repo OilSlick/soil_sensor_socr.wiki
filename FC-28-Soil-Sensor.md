@@ -40,3 +40,13 @@ A better way of calibrating might be to soak the soil until it puddles around th
 Update April 22, 2020: I later did this form of 'calibration' and it came to the same results as a glass of water. 
 
 <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/calibrating.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/calibrating.jpeg" width="35%"></a> <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/calibrating1.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/calibrating1.jpeg" width="35%"></a>
+
+## Lessons learned
+
+Two of the sensor probes I used did not survive much longer than 30 days in the moist soil of Bali during the wet season. The first sensor failure I had was after about 10 days of deployment and the point of failure was the connection posts that I had left exposed to the elements. 
+
+<a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/probe-post.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/probe-post.jpeg" width="35%"></a> <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/probe-post1.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/probe-post1.jpeg" width="35%"></a>
+
+The second probe failure was also a corrosion/oxidation failure. I have no idea how long this degradation process was occurring and how it affected the data, which it undoubtedly did. My method of cleaning also didn't help in the long run. I first used a nylon brush, which was okay, but that revealed some crusty bits that I took a metal brush to and that was a bad idea, as the brush took off more of the very corroded and oxidized strip. 
+
+<a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/corrosion.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/corrosion.jpeg" width="35%"></a> <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/corrosion1.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/corrosion1.jpeg" width="35%"></a>
