@@ -79,6 +79,16 @@ In LoRa terms, it's all just payload. But each microcontroller using the duplex 
 
 ## Lessons learned
 
-For the overall unit I had a couple of learning points. The most obvious was an over-voltage problem from by the solar panel. The solar panel is a great unit from Adafruit that can supply up to 6 volts. When I did the final protoboard and the connection from the LiPo charging unit, I did not include a regulator to drop the power down to an acceptable value for the M0 Feather and that resulted in squirrelly, inaccurate readings from all four sensors. At first I thought the squirrelly data could have been an overheating problem, as the entire monitor sits in the direct sun all day, so I did a little bandana test to keep it cool and rule out heat as the problem. 
+### Internal moisture
+
+After 30 days of continuous deployment (to the day), the device stopped working due to water build-up inside the box. I believe the water got into the box through the cable gland. The device sat flat on the ground and was directly exposed to the sun all day, every day. With the heat, everything would expand and contract and while I sealed most holes with hotglue (flexible), I didn't apply any directly to the hole where the cables pass into the box. 
+
+Since the box wasn't oriented with the gland at the bottom, water could more easily enter the box. 
+
+Solution: Orient the box with all openings facing downward if possible and use an inexpensive moisture/temp sensor (i.e., DHT11) inside the box to detect problems before internal electronics get damaged. 
+
+### Power supply
+
+The solar panel is a great unit from Adafruit that can supply up to 6 volts. When I did the final protoboard and the connection from the LiPo charging unit, I did not include a regulator to drop the power down to an acceptable value for the M0 Feather and that resulted in squirrelly, inaccurate readings from all four sensors. At first I thought the squirrelly data could have been an overheating problem, as the entire monitor sits in the direct sun all day, so I did a little bandana test to keep it cool and rule out heat as the problem. 
 
 <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/over-voltage.png"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/over-voltage.png" width="35%"></a> <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/heat.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/heat.jpeg" width="35%"></a>
