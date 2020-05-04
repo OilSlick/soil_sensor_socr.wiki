@@ -8,7 +8,7 @@ The goal was to detect differences in temperature and/or moisture levels between
 
 ### This WiKi
 
-At the top of the sidebar on the right is an index of sorts of all the pages included in this WiKi (in a box titled "Pages" along with the pages count). This WiKi will be the main location for detailed information about the overall unit and relevant components. 
+This WiKi is the main location for detailed information about the overall station and relevant components. In the sidebar to the right is a table of contents linking to the major sections of the wiki. There are currently three pages in the wiki; this one for the main project and overall station and then a separate page for each of the sensor types. 
 
 If you're not familiar with GitHub (this site/service); GitHub allows one to publish code, track changes, and manage changes from multiple people, among other things. You can see the code for the microcontroller using the navigation link titled [<>Code](https://github.com/OilSlick/soil_sensor_socr) above. 
 
