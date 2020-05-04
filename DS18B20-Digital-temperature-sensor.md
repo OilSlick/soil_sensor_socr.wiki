@@ -25,7 +25,9 @@ for ( i = 0; i < 9; i++) {           // we need 9 bytes
 
 I then use those 9 bytes to build the LoRa transmission to be sent to the web gateway. 
 
-Decoding the raw data into human-readable format is relatively easy:
+Decoding the raw data into human-readable format is relatively easy.
+
+Note; you only need the first two bytes from the probes for a temperature reading. I was transmitting the full nine bytes unnecessarily. 
 
 ```
 int16_t raw = (data[1] << 8) | data[0];
