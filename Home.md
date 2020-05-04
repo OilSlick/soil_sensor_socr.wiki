@@ -34,7 +34,7 @@ The overall monitor is comprised of the following components:
 
 2 X [FC-28 Soil Moisture Meter](http://klinikrobot.com/product/sensor/soil-moisture-sensor/soil-moisture-hygrometer-sensor-fc-28.html) | [(more information on my usage of the FC-28)](https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor)
 
-[Adafruit Feather M0 with LoRa Radio Module](https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/overview)
+[Adafruit Feather M0 with LoRa Radio Module](https://www.adafruit.com/product/3179)
 
 [6V 3.5W Solar panel](https://www.adafruit.com/product/500)
 
