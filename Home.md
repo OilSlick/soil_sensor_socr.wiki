@@ -1,14 +1,3 @@
-##### Table of Contents  
-  
-<a href="#project-information">Project Information</a><BR>
-<a href="#this-wiki">This Wiki info</a><BR>
-<a href="#twitter">Twitter info</a><BR>
-<a href="#ioadafruit">io.Adafruit info</a><BR>
-<a href="#initial-build">Initial build info</a><BR>
-<a href="#overall-function">Overall function</a><BR>
-<a href="#lora-radio">LoRa radio</a><BR>
-<a href="#lessons-learned">Lessons learned</a><BR>
-
 ## Project information
 
 ### Background
