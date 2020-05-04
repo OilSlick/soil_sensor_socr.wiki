@@ -26,7 +26,7 @@ On that dashboard I have created two graphs; one for temp and one for moisture. 
 
 As I complete the initial build, I'm updating a [Twitter thread](https://twitter.com/OilSlickCoffee/status/1239698555561865216). There are photos there and you are welcome to follow along there and even comment if you'd like. That Twitter thread kinda forks around in a couple of places as I've had "side" conversations about certain tweets, so do explore around it a bit. This is as much an experiment with Twitter and "working with the garage door open" as it is testing soil. 
 
-## Hardware
+### Hardware
 
 The overall monitor is comprised of the following components:
 
@@ -42,7 +42,7 @@ The overall monitor is comprised of the following components:
 
 NCR18650B 3400mAh 3.6V 30A Li-ion Battery
 
-## Overall Function
+### Overall Function
 
 The M0 counts milliseconds until the interval threshold is met and it then takes readings from the sensors one at a time and broadcasts the readings (one at a time) using the LoRa radio. There is 5s delay between each successive sensor reading+broadcast to make sure the web gateway has time to receive the transmission and pass it on to the Web. 
 
