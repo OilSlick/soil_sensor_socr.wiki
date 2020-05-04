@@ -36,3 +36,11 @@ fahrenheit = celsius * 1.8 + 32.0;
 
 ## Calibrating
 None necessary. I did test the units in ice-water and was happy with the results. Again, these devices worked as advertised, right out of the box. 
+
+## Lessons learned
+
+### They just worked
+
+These temp probes were very easy to deploy. The OneWire feature meant that I could connect both probes together with a "Y" junction and consume fewer GPIO pins on the microcontroller and that also meant fewer wires to pass through the cable gland. 
+
+Post deployment, all that was necessary is an easy rinsing of the dirt on them and they're ready to be redeployed with a new project. 
