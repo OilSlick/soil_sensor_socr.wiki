@@ -1,3 +1,14 @@
+##### Table of Contents  
+  
+<a href="#project-information">Project Information</a><BR>
+<a href="#this-wiki">This Wiki info</a><BR>
+<a href="#twitter">Twitter info</a><BR>
+<a href="#ioadafruit">io.Adafruit info</a><BR>
+<a href="#initial-build">Initial build info</a><BR>
+<a href="#overall-function">Overall function</a><BR>
+<a href="#lora-radio">LoRa radio</a><BR>
+<a href="#lessons-learned">Lessons learned</a><BR>
+
 ## Project information
 
 ### Background
@@ -78,6 +89,9 @@ I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protoco
 In LoRa terms, it's all just payload. But each microcontroller using the duplex protocol expects the first five bytes of data to be formatted as above. And because it's a radio transmission, all of the data is broadcasted and all units who can receive the radio transmission receive the full payload. But with the addressing scheme you can make conditional decisions for processing the payload received and you can do some error handling (checking payload size, etc). 
 
 ## Lessons learned
+
+<a href="https://github.com/OilSlick/soil_sensor_socr/wiki/DS18B20-Digital-temperature-sensor#lessons-learned">DS18B20 Lessons learned</a><BR>
+<a href="https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor#lessons-learned">FC-28 Lessons learned</a><BR>
 
 ### Internal moisture
 
