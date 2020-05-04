@@ -94,4 +94,6 @@ Solution: Orient the box with all openings facing downward if possible and use a
 
 The solar panel is a great unit from Adafruit that can supply up to 6 volts. When I did the final protoboard and the connection from the LiPo charging unit, I did not include a regulator to drop the power down to an acceptable value for the M0 Feather and that resulted in squirrelly, inaccurate readings from all four sensors. At first I thought the squirrelly data could have been an overheating problem, as the entire monitor sits in the direct sun all day, so I did a little bandana test to keep it cool and rule out heat as the problem. 
 
+Solution: Installed an LM4931 regulator. See [Issue #4](https://github.com/OilSlick/soil_sensor_socr/issues/4#issue-590668326)
+
 <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/over-voltage.png"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/over-voltage.png" width="35%"></a> <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/heat.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/heat.jpeg" width="35%"></a>
