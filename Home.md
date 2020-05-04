@@ -67,7 +67,7 @@ The web gateway receives the LoRa broadcast and evaluates the following:
 
 ### LoRa radio
 
-I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa). The 'duplex protocol' example from Sandeep simply creates a standard 'packet header' of information that all LoRa devices in the network know and utilize. For example, each LoRa transmission payload consists of the following information in the following order (each piece of information is one byte) in the first five bytes of overall payload:
+I am using a minimally modified version of [Sandeep Mistry's LoRa duplex protocol](https://github.com/sandeepmistry/arduino-LoRa). The 'duplex protocol' example from Sandeep simply creates a standard packet header of information that all LoRa devices in the network know and utilize. Each unit participating in the micro network expects the information to be formatted the same for every transmission. For example, each LoRa transmission payload consists of the following information in the following order (each piece of information is one byte) in the first five bytes of overall payload:
 
 * Byte 1: Destination address (an arbitrary address you give to each LoRa radio)
 * Byte 2: Local address
