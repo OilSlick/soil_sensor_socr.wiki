@@ -13,9 +13,9 @@
 
 ### Background
 
-This is (hopefully) for a school project for a soil sciences class. I say *hopefully* because the full details of the assignment haven't been released yet, just a teaser about research to do. So I figured rather than just research theory, I would throw in some field work. And even if I am not able to use this for the school project, it is still a learning experience. 
+This was a field activity for a school project for a soil sciences class in which I gathered research about cover crops and their effects on soil. For the field activity, I built this monitoring station to compare the temperature and relative moisture levels of two areas of my lawn: one covered with a broadleaf turf grass and the other an exposed patch. 
 
-The goal is to compare a patch of lawn that has fully exposed soil to a patch of lawn covered with a broadleaf grass to see any differences in temperature and moisture.
+The goal was to detect differences in temperature and/or moisture levels between the two patches of soil. Despite a few hardware failures (<a href="https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor#lessons-learned">mostly with the FC-28 probes</a>), I was able to get some meaningful data and see some good trends illustrated when the data was graphed. 
 
 ### This WiKi
 
