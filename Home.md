@@ -90,6 +90,8 @@ Since the box wasn't oriented with the gland at the bottom, water could more eas
 
 Solution: Orient the box with all openings facing downward if possible and use an inexpensive moisture/temp sensor (i.e., DHT11) inside the box to detect problems before internal electronics get damaged. 
 
+<a href="https://user-images.githubusercontent.com/6502823/81399433-8fdf8d00-915d-11ea-9198-4b267e8ce708.jpeg"><img src="https://user-images.githubusercontent.com/6502823/81399433-8fdf8d00-915d-11ea-9198-4b267e8ce708.jpeg" width="300"></a> <a href="https://user-images.githubusercontent.com/6502823/81399439-97069b00-915d-11ea-9b18-269b88fff6f9.jpeg"><img src="https://user-images.githubusercontent.com/6502823/81399439-97069b00-915d-11ea-9b18-269b88fff6f9.jpeg" width="300"></a>
+
 ### Power supply
 
 The solar panel is a great unit from Adafruit that can supply up to 6 volts. When I did the final protoboard and the connection from the LiPo charging unit, I did not include a regulator to drop the power down to an acceptable value for the M0 Feather and that resulted in squirrelly, inaccurate readings from all four sensors. At first I thought the squirrelly data could have been an overheating problem, as the entire monitor sits in the direct sun all day, so I did a little bandana test to keep it cool and rule out heat as the problem. 
