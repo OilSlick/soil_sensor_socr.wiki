@@ -32,13 +32,13 @@ There are photos there and you are welcome to follow along there and even commen
 
 The overall monitor is comprised of the following components:
 
-2 X [Waterproof DS18B20 Digital temperature sensor](https://www.adafruit.com/product/381)
+2 X [Waterproof DS18B20 Digital temperature sensor](https://www.adafruit.com/product/381) | [(more information on my usage of the DS18B20)](https://github.com/OilSlick/soil_sensor_socr/wiki/DS18B20-Digital-temperature-sensor)
 
 2 X [FC-28 Soil Moisture Meter](http://klinikrobot.com/product/sensor/soil-moisture-sensor/soil-moisture-hygrometer-sensor-fc-28.html) | [(more information on my usage of the FC-28)](https://github.com/OilSlick/soil_sensor_socr/wiki/FC-28-Soil-Sensor)
 
 [Adafruit Feather M0 with LoRa Radio Module](https://www.adafruit.com/product/3179)
 
-[6V 3.5W Solar panel](https://www.adafruit.com/product/500)
+[6V 3.5W Solar panel](https://www.adafruit.com/product/500) (From [Voltaics](https://voltaicsystems.com/), resold by Adafruit)
 
 [USB / DC / Solar Lithium Ion/Polymer charger - v2](https://www.adafruit.com/product/390)
 
@@ -96,8 +96,10 @@ Solution: Orient the box with all openings facing downward if possible and use a
 
 ### Power supply
 
-The solar panel is a great unit from Adafruit that can supply up to 6 volts. When I did the final protoboard and the connection from the LiPo charging unit, I did not include a regulator to drop the power down to an acceptable value for the M0 Feather and that resulted in squirrelly, inaccurate readings from all four sensors. At first I thought the squirrelly data could have been an overheating problem, as the entire monitor sits in the direct sun all day, so I did a little bandana test to keep it cool and rule out heat as the problem. 
+The solar panel is a great unit from Voltaic, resold by Adafruit that can supply up to 6 volts at 3.5 watts. When I did the final protoboard and wired the connection from the LiPo charging unit, I did not include a regulator to drop the power down to an acceptable value for the M0 Feather and that resulted in squirrelly, inaccurate readings from all four sensors. At first I thought the squirrelly data could have been an overheating problem, as the entire monitor sits in the direct sun all day. I did a little bandana test to keep it cool and rule out heat as the problem. 
 
 Solution: Installed an LM4931 regulator. See [Issue #4](https://github.com/OilSlick/soil_sensor_socr/issues/4#issue-590668326)
+
+See also: [Twitter thread beginning here](https://twitter.com/OilSlickCoffee/status/1242305300813639682?s=20)
 
 <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/over-voltage.png"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/over-voltage.png" width="35%"></a> <a href="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/heat.jpeg"><img src="https://github.com/OilSlick/soil_sensor_socr/blob/master/.github/images/heat.jpeg" width="35%"></a>
